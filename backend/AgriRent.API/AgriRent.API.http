@@ -1,0 +1,6 @@
+@AgriRent.API_HostAddress = http://localhost:5078
+
+GET {{AgriRent.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

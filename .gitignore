@@ -1,0 +1,18 @@
+# ===== BACKEND =====
+backend/**/bin/
+backend/**/obj/
+backend/**/*.user
+backend/**/*.suo
+backend/.vs/
+backend/**/appsettings.Development.json
+
+# ===== FRONTEND =====
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# ===== GENERAL =====
+.DS_Store
+Thumbs.db
+*.log
